@@ -1,0 +1,96 @@
+/* Colours and fonts used across the whole site. Change them here once. */
+:root {
+  --ink: #1f2a33;
+  --muted: #52606b;
+  --accent: #23506b;
+  --line: #d5dce1;
+  --page: #ffffff;
+  --soft: #f2f5f7;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  /* Fill the screen so the footer sits at the bottom on short pages */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+/* Keeps text in a narrow, readable column */
+.wrap {
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+h1, h2, .site-name { font-family: var(--serif); font-weight: 400; }
+h1 { font-size: 2.25rem; line-height: 1.2; margin: 0 0 1rem; }
+h2 { font-size: 1.5rem; line-height: 1.3; margin: 2.5rem 0 0.75rem; }
+p { margin: 0 0 1.25rem; }
+
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.lead { font-size: 1.25rem; line-height: 1.55; }
+
+/* Hidden link that appears for people using a keyboard */
+.skip-link { position: absolute; left: -999rem; }
+.skip-link:focus { left: 1rem; top: 0.5rem; padding: 0.5rem 1rem; background: var(--page); }
+
+/* Top of every page */
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header .wrap { padding-top: 1.25rem; padding-bottom: 0.5rem; }
+.site-name { color: var(--ink); font-size: 1.375rem; text-decoration: none; }
+nav ul { display: flex; flex-wrap: wrap; column-gap: 1.5rem; margin: 0.25rem 0 0; padding: 0; list-style: none; }
+nav a { display: block; padding: 0.625rem 0; font-size: 1rem; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px var(--accent); }
+
+main.wrap { flex: 1; padding-top: 2.5rem; padding-bottom: 3.5rem; }
+
+/* Home page */
+.photo { width: 11rem; height: 13.75rem; object-fit: cover; }
+div.photo { display: flex; align-items: center; justify-content: center; text-align: center; }
+.page-links { margin: 2.5rem 0 0; padding: 0; list-style: none; }
+.page-links li { padding: 1rem 0; border-top: 1px solid var(--line); }
+.page-links a { display: block; font-family: var(--serif); font-size: 1.25rem; }
+.page-links span { color: var(--muted); font-size: 1rem; }
+
+/* Writing page */
+.writing-list { margin: 2rem 0 0; padding: 0; list-style: none; }
+.writing-list li { padding: 1.75rem 0 0.75rem; border-top: 1px solid var(--line); }
+.writing-list h2 { margin-top: 0; }
+.writing-list .details { margin-bottom: 0.75rem; color: var(--muted); font-size: 1rem; }
+
+/* Contact page */
+.contact-list { margin: 2rem 0 0; }
+.contact-list dt { font-family: var(--serif); font-size: 1.25rem; }
+.contact-list dd { margin: 0.25rem 0 1.5rem; overflow-wrap: anywhere; }
+
+/* Dashed boxes mark text you still need to write.
+   Remove class="placeholder" from a line once you have filled it in. */
+.placeholder { padding: 0.625rem 0.875rem; background: var(--soft); border: 1px dashed #7b8a95; color: var(--muted); }
+
+/* Bottom of every page */
+.site-footer { border-top: 1px solid var(--line); background: var(--soft); color: var(--muted); font-size: 1rem; }
+.site-footer .wrap { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.site-footer p { margin: 0 0 0.5rem; }
+
+/* Wider screens: tablets and computers */
+@media (min-width: 40rem) {
+  h1 { font-size: 2.75rem; }
+  .site-header .wrap { display: flex; align-items: baseline; justify-content: space-between; }
+  .intro { display: grid; grid-template-columns: 1fr 11rem; gap: 2.5rem; align-items: start; }
+  main.wrap { padding-top: 4rem; }
+}

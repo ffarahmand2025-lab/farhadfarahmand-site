@@ -1,0 +1,10 @@
+{
+  // The name of the project on Cloudflare.
+  "name": "farhadfarahmand-site",
+  // Tells Cloudflare which version of its own system to use. You can leave this alone.
+  "compatibility_date": "2026-12-01",
+  // Publish everything in the "public" folder, and nothing outside it.
+  "assets": {
+    "directory": "./public"
+  }
+}

@@ -26,6 +26,9 @@ Approved facts, the only ones that may be stated without asking:
 - Name: Farhad Farahmand
 - Internationally trained lawyer
 - LL.M. candidate at Osgoode Hall Law School in Toronto
+- Interested in private law
+- The writing listed on the Writing page
+- The email address and LinkedIn link on the Contact page. Keep the email address in number codes, and do not write it anywhere else in this repository.
 
 Rules:
 

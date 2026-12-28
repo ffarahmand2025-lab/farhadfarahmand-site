@@ -28,7 +28,7 @@ Approved facts, the only ones that may be stated without asking:
 - LL.M. candidate at Osgoode Hall Law School in Toronto
 - Interested in private law
 - The writing listed on the Writing page
-- The email address and LinkedIn link on the Contact page. Keep the email address in number codes, and do not write it anywhere else in this repository.
+- The email address and the LinkedIn, X and Threads links on the Contact page. Keep the email address in number codes, and do not write it anywhere else in this repository.
 
 Rules:
 

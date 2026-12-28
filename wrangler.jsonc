@@ -3,8 +3,12 @@
   "name": "farhadfarahmand-site",
   // Tells Cloudflare which version of its own system to use. You can leave this alone.
   "compatibility_date": "2026-12-01",
+  // Lets Cloudflare build a preview link for changes that are not live yet.
+  "previews": {},
   // Publish everything in the "public" folder, and nothing outside it.
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    // Show public/404.html when someone opens an address that does not exist.
+    "not_found_handling": "404-page"
   }
 }

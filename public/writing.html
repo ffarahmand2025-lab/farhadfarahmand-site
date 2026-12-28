@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Writing | Farhad Farahmand</title>
   <meta name="description" content="Writing by Farhad Farahmand.">
+  <link rel="canonical" href="https://farhadfarahmand.com/writing">
+
+  <!-- What people see when the page is shared on LinkedIn, X or Threads -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Writing | Farhad Farahmand">
+  <meta property="og:description" content="Writing by Farhad Farahmand.">
+  <meta property="og:url" content="https://farhadfarahmand.com/writing">
+  <meta property="og:image" content="https://farhadfarahmand.com/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,7 +26,7 @@
       <a class="site-name" href="index.html">Farhad Farahmand</a>
       <nav aria-label="Main">
         <ul>
-          <li><a href="index.html">Home</a></li>
+          <li><a href="journey.html">Journey</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="writing.html" aria-current="page">Writing</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -24,19 +35,25 @@
     </div>
   </header>
 
-  <main id="main" class="wrap">
-    <h1>Writing</h1>
-    <p>This page lists my writing, with a link wherever a piece is available online. Nothing here is advice about a particular situation.</p>
+  <main id="main">
+    <section class="page-top">
+      <div class="wrap thread">
+        <h1>Writing</h1>
+        <p class="lead">My writing, with a link wherever a piece is available online. Nothing here is advice about a particular situation.</p>
+      </div>
+    </section>
 
-    <!-- Each <li> ... </li> block is one piece of writing.
+    <!-- Each <article> ... </article> block is one piece of writing, newest at the top.
          Copy a block to add a piece; delete a block to remove one. -->
-    <ul class="writing-list">
-      <li>
-        <h2><a href="https://canliiconnects.org/en/commentaries/100373">Auditing the referrals that never came: the IRC’s annual review after Emerge</a></h2>
-        <p class="details">CanLII Connects, December 2026</p>
-        <p>A comment on <em>Ontario Securities Commission v Emerge Canada Inc</em>, 2026 ONCMT 35. An independent review committee (IRC) reviews conflicts of interest that an investment fund’s manager refers to it. I argue that its yearly assessment should also cover the conflicts it knows the manager declined to refer.</p>
-      </li>
-    </ul>
+    <section class="timeline">
+      <div class="wrap thread">
+        <article class="entry">
+          <p class="date">Case comment, CanLII Connects, December 2026</p>
+          <h2><a href="https://canliiconnects.org/en/commentaries/100373">Auditing the referrals that never came: the IRC’s annual review after Emerge</a></h2>
+          <p>A comment on <em>Ontario Securities Commission v Emerge Canada Inc</em>, 2026 ONCMT 35. An independent review committee (IRC) reviews conflicts of interest that an investment fund’s manager refers to it. I argue that its yearly assessment should also cover the conflicts it knows the manager declined to refer.</p>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">

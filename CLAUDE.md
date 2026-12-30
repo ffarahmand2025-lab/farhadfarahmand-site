@@ -8,9 +8,11 @@ This repository is public. Never write private details in any file here, includi
 
 - Plain HTML and CSS only. No JavaScript, frameworks or build step. (The Home page has a small fact sheet for search engines inside a `<script>` tag. It is data, not a program.)
 - Site files live in `public/`. Everything in that folder is published.
+- `public/_headers` holds the safety rules Cloudflare sends with every page. It allows files from this website only, so a script, font, photo or video from another website will not load. Do not loosen it without asking the owner.
 - `wrangler.jsonc` tells Cloudflare Workers to publish `public/` as static assets.
 - The project name is `farhadfarahmand-site`.
 - Fonts are in `public/fonts/` and photos in `public/images/`, so nothing loads from other websites. The portrait is `public/photo.jpg`.
+- Link to pages without `.html` (`/journey`, and `/` for Home). The longer form works but makes visitors wait for an extra step.
 - Pages: Home (`index.html`), Journey (`journey.html`), About (`about.html`), Writing (`writing.html`), Contact (`contact.html`), and `404.html` for addresses that do not exist. When you add a page, add it to `sitemap.xml` too.
 - The header and footer are repeated in each page. Change them in all six files.
 

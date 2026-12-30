@@ -1,0 +1,3 @@
+# Temporary files made when the site is tested on a computer
+.wrangler/
+node_modules/

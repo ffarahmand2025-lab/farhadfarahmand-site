@@ -2,8 +2,10 @@
 # If something on the site stops loading after a change, look here first.
 
 /*
-  # Only load files from this website. Nothing from other websites, no forms, and no other site may show these pages in a frame.
-  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  # Only load files from this website. No forms, and no other site may show these pages in a frame.
+  # The one exception is static.cloudflareinsights.com: Cloudflare Web Analytics, which counts visits.
+  # connect-src lets it send its counts back.
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   # The same "no frames" rule, for older browsers.
   X-Frame-Options: DENY
   # Always use the secure (https) address for the next year.

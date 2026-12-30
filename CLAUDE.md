@@ -6,9 +6,9 @@ This repository is public. Never write private details in any file here, includi
 
 ## How the site is built
 
-- Plain HTML and CSS only. No JavaScript, frameworks or build step. (The Home page has a small fact sheet for search engines inside a `<script>` tag. It is data, not a program.)
+- Plain HTML and CSS only. No JavaScript, frameworks or build step. (The Home page has a small fact sheet for search engines inside a `<script>` tag. It is data, not a program.) Cloudflare adds one small script of its own to the live pages, to count visits (Web Analytics). The owner wants it. It is not in these files.
 - Site files live in `public/`. Everything in that folder is published.
-- `public/_headers` holds the safety rules Cloudflare sends with every page. It allows files from this website only, so a script, font, photo or video from another website will not load. Do not loosen it without asking the owner.
+- `public/_headers` holds the safety rules Cloudflare sends with every page. It allows files from this website only, plus the Cloudflare Web Analytics script, so any other script, font, photo or video from another website will not load. Keep the analytics script allowed, or visits stop being counted. Do not loosen it without asking the owner.
 - `wrangler.jsonc` tells Cloudflare Workers to publish `public/` as static assets.
 - The project name is `farhadfarahmand-site`.
 - Fonts are in `public/fonts/` and photos in `public/images/`, so nothing loads from other websites. The portrait is `public/photo.jpg`.

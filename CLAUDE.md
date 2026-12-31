@@ -29,7 +29,7 @@ This repository is public. Never write private details in any file here, includi
 Approved facts, the only ones that may be stated without asking:
 
 - Name: Farhad Farahmand
-- Internationally trained lawyer
+- Internationally trained law graduate
 - LL.M. candidate at Osgoode Hall Law School in Toronto
 - Interested in private law
 - The writing listed on the Writing page
